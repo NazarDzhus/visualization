@@ -1,0 +1,31 @@
+Lab 3 panorama report
+====================
+Images: 4
+Reference index: 2
+Panorama size: 2034x629
+
+Input images order:
+0: 01.jpg
+1: 02.jpg
+2: 03.jpg
+3: 04.jpg
+
+Pairwise registration (right image -> left image):
+[0 <- 1] kp_left=5000, kp_right=5000, matches=1045, inliers=919/1045, rmse=1.0510
+Transform:
+   0.998632 -0.052289  393.356655
+   0.052289  0.998632  4.379148
+   0.000000  0.000000  1.000000
+
+[1 <- 2] kp_left=5000, kp_right=5000, matches=1705, inliers=1586/1705, rmse=1.1000
+Transform:
+   0.998135 -0.061040  396.668714
+   0.061040  0.998135 -19.085540
+   0.000000  0.000000  1.000000
+
+[2 <- 3] kp_left=5000, kp_right=5000, matches=1306, inliers=1155/1306, rmse=1.0286
+Transform:
+   0.999656 -0.026240  386.632239
+   0.026240  0.999656 -27.698150
+   0.000000  0.000000  1.000000
+

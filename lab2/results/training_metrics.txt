@@ -1,0 +1,8 @@
+MNIST Lab 2 training results
+===========================
+Epochs: 10
+Batch size: 128
+Learning rate: 0.08
+Hidden size: 128
+Final test loss: 0.114147
+Final test accuracy: 0.966800

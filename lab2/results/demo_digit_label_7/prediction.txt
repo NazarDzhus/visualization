@@ -1,0 +1,27 @@
+MNIST Lab 2 recognition report
+=============================
+Image: photos/demo_digit_label_7.png
+Best prediction: digit=7, confidence=0.999138, angle=-3.0
+
+All rotation attempts (sorted by confidence):
+angle=  -3.0 | digit=7 | confidence=0.999138
+angle=  -6.0 | digit=7 | confidence=0.999129
+angle=  +0.0 | digit=7 | confidence=0.999108
+angle=  -9.0 | digit=7 | confidence=0.999080
+angle= -12.0 | digit=7 | confidence=0.998968
+angle= -15.0 | digit=7 | confidence=0.998650
+angle=  +3.0 | digit=7 | confidence=0.998328
+angle= -18.0 | digit=7 | confidence=0.998178
+angle= -21.0 | digit=7 | confidence=0.997036
+angle=  +6.0 | digit=7 | confidence=0.996375
+angle= -24.0 | digit=7 | confidence=0.994471
+angle=  +9.0 | digit=7 | confidence=0.992406
+angle= -27.0 | digit=7 | confidence=0.987722
+angle= +12.0 | digit=7 | confidence=0.984153
+angle= -30.0 | digit=7 | confidence=0.970525
+angle= +15.0 | digit=7 | confidence=0.962427
+angle= +18.0 | digit=7 | confidence=0.935108
+angle= +21.0 | digit=7 | confidence=0.886459
+angle= +24.0 | digit=7 | confidence=0.788995
+angle= +27.0 | digit=7 | confidence=0.667166
+angle= +30.0 | digit=7 | confidence=0.538976
